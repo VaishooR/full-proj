@@ -40,8 +40,15 @@ export default defineConfig({
   /* Configure projects for major browsers */
   projects: [
     {
+      name: 'Setup',
+      testMatch: 'globalSetup.ts',
+    },
+    {
       name: 'chromium',
-      use: { ...devices['Desktop Chrome'] },
+      dependencies: ['Setup'],
+      use: { ...devices['Desktop Chrome'],
+        storageState: 'auth.json'
+       },
     },
 
     // {

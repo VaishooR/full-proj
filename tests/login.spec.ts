@@ -6,9 +6,5 @@ test("Login Test", async ({ loginPage, encryptDecrypt }) => {
     // console.log('Encrypted Username : ' + encryptedUsername);
     // console.log('Encrypted Password : ' + encryptedPassword);
 
-    const decryptedUsername = await encryptDecrypt.decryptData(process.env.USER_NAME!);
-    const decryptedPassword = await encryptDecrypt.decryptData(process.env.PASSWORD!);
-
-    await loginPage.gotoLoginPage();
-    await loginPage.login(decryptedUsername, decryptedPassword);
+   
 })
