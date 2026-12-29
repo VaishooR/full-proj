@@ -3,7 +3,13 @@
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
-  "scripts": {},
+  "scripts": {
+    "test" : "npx playwright test",
+    "test_dev" : "cross-env ENV_NAME=dev npx playwright test",
+    "test_qa" : "cross-env ENV_NAME=qa npx playwright test",
+    "test_uat" : "cross-env ENV_NAME=uat npx playwright test",
+    "test_report" : "npx playwright show-report"
+  },
   "keywords": [],
   "author": "",
   "license": "ISC",
@@ -11,5 +17,10 @@
   "devDependencies": {
     "@playwright/test": "^1.66.1",
     "@types/node": "^26.6.12"
+  },
+  "dependencies": {
+    "cross-env": "^10.1.0",
+    "crypto-js": "^4.2.0",
+    "dotenv": "^18.0.10"
   }
 }
